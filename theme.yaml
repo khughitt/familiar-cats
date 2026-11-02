@@ -38,7 +38,8 @@
 # DEFAULT BY NAME, not by a flag. src/config.js's DEFAULT_THEME has always been
 # the string `cats`, so occupying that id is the whole of "make it the default" —
 # there is no second place that has to agree.
-spec-version: 1
+# ROLES: ginger holds the reserved `default` role (the member a project gets when it names none); the other eleven hold no role and are reachable only by a project's pin.
+spec-version: 2
 id: cats
 label: Cats
 rows: 4
@@ -46,7 +47,7 @@ members:
   - id: ginger
     asset-root: sprites/ginger
     label: Ginger
-    slots: [0]
+    roles: [default]
     persona: leans in far closer than the situation calls for, entirely delighted
       that you are here
     animation:
@@ -79,7 +80,7 @@ members:
   - id: maine-coon
     asset-root: sprites/maine-coon
     label: Maine Coon
-    slots: [1]
+    roles: []
     persona: regards you levelly from a height it does not need to explain
     animation:
       kind: static
@@ -111,7 +112,7 @@ members:
   - id: tortoiseshell
     asset-root: sprites/tortoiseshell
     label: Tortoiseshell
-    slots: [2]
+    roles: []
     persona: came from nowhere in particular and has never felt the need to account
       for it
     animation:
@@ -144,7 +145,7 @@ members:
   - id: impostor
     asset-root: sprites/impostor
     label: Impostor
-    slots: [3]
+    roles: []
     persona: holds very still and hopes you have not noticed, which you have
     animation:
       kind: static
@@ -176,7 +177,7 @@ members:
   - id: meerkat
     asset-root: sprites/meerkat
     label: Meerkat
-    slots: [4]
+    roles: []
     persona: has spotted you, has not yet decided what you are, and is not going to
       look away first
     animation:
@@ -211,7 +212,7 @@ members:
   - id: spectral-cat
     asset-root: sprites/spectral-cat
     label: Spectral Cat
-    slots: [5]
+    roles: []
     persona: looks at you as if you are the one who is late
     animation:
       kind: static
@@ -243,7 +244,7 @@ members:
   - id: seal-point
     asset-root: sprites/seal-point
     label: Seal-Point
-    slots: [6]
+    roles: []
     persona: has already told you three times and is going to tell you again
     animation:
       kind: static
@@ -275,7 +276,7 @@ members:
   - id: chartreux
     asset-root: sprites/chartreux
     label: Chartreux
-    slots: [7]
+    roles: []
     persona: is pleased to see you and sees no reason to hide it
     animation:
       kind: static
@@ -307,7 +308,7 @@ members:
   - id: arcane-cat
     asset-root: sprites/arcane-cat
     label: Arcane Cat
-    slots: [8]
+    roles: []
     persona: has read your code already and is waiting to see whether you will
       mention it
     animation:
@@ -340,7 +341,7 @@ members:
   - id: tuxedo
     asset-root: sprites/tuxedo
     label: Tuxedo
-    slots: [9]
+    roles: []
     persona: is dressed for an occasion that was cancelled, and has turned up anyway
     animation:
       kind: static
@@ -372,7 +373,7 @@ members:
   - id: persian
     asset-root: sprites/persian
     label: Persian
-    slots: [10]
+    roles: []
     persona: has never once hurried and is not going to start now
     animation:
       kind: static
@@ -408,7 +409,7 @@ members:
   - id: odd-eyed-white
     asset-root: sprites/odd-eyed-white
     label: Odd-Eyed White
-    slots: [11]
+    roles: []
     persona: holds your gaze slightly longer than is comfortable, in a friendly way
     animation:
       kind: static
