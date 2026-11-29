@@ -38,7 +38,11 @@
 # DEFAULT BY NAME, not by a flag. src/config.js's DEFAULT_THEME has always been
 # the string `cats`, so occupying that id is the whole of "make it the default" —
 # there is no second place that has to agree.
-# ROLES: ginger holds the reserved `default` role (the member a project gets when it names none); the other eleven hold no role and are reachable only by a project's pin.
+# ROSTER CUT TO TEN (cats v3): arcane-cat and meerkat were dropped at the owner's
+# call, with their sprites. The paragraphs above describe the twelve as scaffolded.
+#
+# ROLES: ginger holds the reserved `default` role. The other nine hold no role: a
+# project gets one by its pin, or else by a hash of its project key.
 spec-version: 2
 id: cats
 label: Cats
@@ -174,41 +178,6 @@ members:
         STRAIGHT UP VERTICAL like a flagpole with a small hook at the tip, ears
         up, head up and pleased — the happy tail-up greeting walk, coming to
         tell you it is finished
-  - id: meerkat
-    asset-root: sprites/meerkat
-    label: Meerkat
-    roles: []
-    persona: has spotted you, has not yet decided what you are, and is not going to
-      look away first
-    animation:
-      kind: static
-    poses:
-      idle: "sitting back on its haunches at rest and AWAKE — eyes open, chin level,
-        looking calmly out at nothing in particular — tail curled round in front
-        of it, both forepaws folded together on its belly, shoulders soft. Idle,
-        not asleep"
-      working: down on all fours and DIGGING hard, both forepaws low and busy throwing
-        sand back beneath it, forequarters down and rump up, tail out straight
-        behind — but the head stays UP with the eyes forward, NEVER lowered
-      needs-input: "seen from a HIGH CAMERA ANGLE, as if you are standing over the
-        meerkat and looking down at it: it sits at your feet, close to you and
-        filling the cell, and tips its face UP to meet your eyes — so the head
-        is large and near, and the chest, shoulders and forepaws foreshorten
-        away below it. Each eye shows a brown iris and a clear darker pupil
-        inside it with a little white at the inner corner — a readable eye, NOT
-        a solid black disc. Wide, open and waiting. A whole animal seen from
-        above, never a floating head"
-      needs-approval: sitting upright front-on facing the viewer with ONE FOREPAW
-        LIFTED AND REACHING OUT TOWARD YOU at chest height, the pad of the paw
-        turned to the viewer, tail braced behind — insistent, pawing at you for
-        attention, eyes on yours
-      error: "STARTLED: whipped bolt upright to its full height, both forepaws
-        snatched up in front of its chest, head thrown back, eyes gone wide and
-        round, the long tail stiff and straight DOWN behind it — caught
-        completely off guard, mouth closed, surprised rather than shrieking"
-      done: scampering toward the viewer on all fours at an easy trot, body level and
-        low, the long thin tail carried straight out BEHIND it and slightly
-        raised, head up and pleased — coming to tell you it is finished
   - id: spectral-cat
     asset-root: sprites/spectral-cat
     label: Spectral Cat
@@ -278,39 +247,6 @@ members:
     label: Chartreux
     roles: []
     persona: is pleased to see you and sees no reason to hide it
-    animation:
-      kind: static
-    poses:
-      idle: "curled up fast asleep: body curled into a loaf, head lowered and resting
-        ON the front paws, EYES CLOSED, tail wrapped around the body — but the
-        ears still stand clearly above the head, never tucked under or
-        flattened"
-      working: scrabbling forward, both front paws low and busy, forequarters down and
-        rump up, tail raised and kinked — but the head stays UP with the ears
-        pricked, NEVER lowered
-      needs-input: "seen from a HIGH CAMERA ANGLE, as if you are standing over the cat
-        and looking down at it: it sits at your feet, close to you and filling
-        the cell, and tips its face UP to meet your eyes — so the head is large
-        and near, and the chest, shoulders and front paws foreshorten away below
-        it. Eyes wide, open and waiting: the look a cat gives you standing
-        beside its empty bowl. A whole animal seen from above, never a floating
-        head"
-      needs-approval: sitting squarely front-on facing the viewer with ONE FRONT PAW
-        LIFTED AND REACHING OUT TOWARD YOU at chest height, the pad of the paw
-        turned to the viewer, the other three paws planted — insistent, pawing
-        at you for attention, eyes on yours
-      error: "startled: back arched, tail raised and bristled, ears flattened back,
-        eyes round and caught out, mouth closed — surprised, not shrieking"
-      done: walking toward the viewer at an easy trot, body level and side-on, TAIL
-        STRAIGHT UP VERTICAL like a flagpole with a small hook at the tip, ears
-        up, head up and pleased — the happy tail-up greeting walk, coming to
-        tell you it is finished
-  - id: arcane-cat
-    asset-root: sprites/arcane-cat
-    label: Arcane Cat
-    roles: []
-    persona: has read your code already and is waiting to see whether you will
-      mention it
     animation:
       kind: static
     poses:

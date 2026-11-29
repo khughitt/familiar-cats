@@ -1,9 +1,9 @@
 # familiar-cats
 
-A twelve-cat theme pack for [familiar](https://github.com/khughitt/familiar).
+A ten-cat theme pack for [familiar](https://github.com/khughitt/familiar).
 Pixel-art cats, each with six states. The pack is spec-version 2: `ginger` holds the
-reserved `default` role, and the other eleven have no roles and are reachable by a
-project's pin.
+reserved `default` role. The other nine have no roles: a project gets one by its pin,
+or else by a hash of its project key.
 
 The sprites are AI-generated, created at Keith Hughitt's direction; he takes
 responsibility for them, as documented in `docs/asset-rights.md`.

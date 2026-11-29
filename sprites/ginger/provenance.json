@@ -114,6 +114,6 @@
   },
   "compileEdge": {
     "edge": "matte-v1",
-    "decision": "docs/specs/2026-10-01-key-edge-matte-design.md"
+    "decision": "https://github.com/khughitt/familiar-forge/blob/cab9662e915c83147646a2ebe590174291eb7614/docs/edge-matte.md"
   }
 }
