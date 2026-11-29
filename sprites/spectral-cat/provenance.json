@@ -103,7 +103,7 @@
     "imageSha256": "68b69550d40804ef9bb2a418a4f8ff1493e3d910720b5b2473d985fa8b50026c"
   },
   "compilePolicy": {
-    "translucency": "opaque",
+    "translucency": "graded",
     "keepDetached": false,
     "authority": {
       "flow": "art/discovery/cats-v2-states",
@@ -117,5 +117,16 @@
   "compileEdge": {
     "edge": "matte-v1",
     "decision": "https://github.com/khughitt/familiar-forge/blob/cab9662e915c83147646a2ebe590174291eb7614/docs/edge-matte.md"
+  },
+  "translucencyGrade": {
+    "method": "post-compile alpha grade of the six state sprites: pale blue-green body pixels ramp from solid at the silhouette rim to a see-through core; dark ink, eyes, nose and near-white glints stay solid; body tint lifted toward rgb(205,255,240)",
+    "params": {
+      "core": 0.4,
+      "rim": 1.0,
+      "rimWidthPx": 48,
+      "lift": 0.65
+    },
+    "script": "forge task forge-f77349, attachment ghost.py",
+    "chosenBy": "owner, 2026-11-29"
   }
 }
