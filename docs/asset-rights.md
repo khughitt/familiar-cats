@@ -10,6 +10,15 @@ via the OpenRouter images endpoint, model `openai/gpt-5.4-image-2`,
 provider-pinned to OpenAI, no BYOK key. Per-image evidence:
 `sprites/<member>/provenance.json` (full request, prompt, image digest, cost).
 
+Addendum, 2026-12-02: the close-up profile pictures under `sprites/<member>/profile/`
+were generated on 2026-12-02 by forge through the same OpenRouter images endpoint and
+model (`openai/gpt-5.4-image-2`, provider-pinned to OpenAI, no BYOK key), each drawn
+from that member's accepted sprites as a reference. Their request and cost receipts are
+kept in the forge sessions that drew them, not in this repository. The spectral-cat
+close-ups were then given the same local see-through grade as its sprites (solid rim,
+40% core), with the eyes and the open mouth kept solid. The terms below were checked on
+2026-08-22 and were not re-checked for this addendum.
+
 ## Documents reviewed
 
 | Document | Version / effective date | URL | Date checked |

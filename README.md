@@ -1,7 +1,9 @@
 # familiar-cats
 
 A ten-cat theme pack for [familiar](https://github.com/khughitt/familiar).
-Pixel-art cats, each with six states. The pack is spec-version 2: `ginger` holds the
+Pixel-art cats, each with six states. Each cat also has six close-up profile pictures,
+one per state, under `sprites/<member>/profile/<state>.png`, for notifications and phone
+cards; the full figures stay the terminal art. The pack is spec-version 2: `ginger` holds the
 reserved `default` role. The other nine have no roles: a project gets one by its pin,
 or else by a hash of its project key.
 
