@@ -12,9 +12,17 @@ responsibility for them, as documented in `docs/asset-rights.md`.
 
 ## Install
 
-```
+First [install familiar](https://github.com/khughitt/familiar#install), which gives each
+coding-agent session a pet. Then add this theme:
+
+```sh
 familiar theme add https://github.com/khughitt/familiar-cats
+familiar whoami
 ```
+
+The theme's id is `cats`. Familiar uses it when no other theme is configured; otherwise set
+`theme: cats` in `~/.config/familiar/config.yaml`. See familiar's README for
+[other themes and how to make your own](https://github.com/khughitt/familiar#themes).
 
 The pack is validated whole and promoted atomically; an install receipt
 records this repository's URL and the installed commit.
